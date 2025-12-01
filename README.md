@@ -3,7 +3,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 -------------
 
-I started learning Programing in June 2024, im enjoying to learning and make more quality website and project
+Tôi bắt đầu học lập trình từ năm 2024, tôi cảm thấy rất thích thú khi được học những kiến thức liên quan đến lập trình và tự làm những trang web hoặc app mobile.
 
 * 🌍  I'm based in Vietnam
 * 🖥️  See my portfolio at [My Portfolio](https://lwg13portfolio.vercel.app/)
