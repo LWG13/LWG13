@@ -1,5 +1,5 @@
 # 💫 About Me:
-Tôi đang học lập trình, nhất là Frontend, Backend, Web, Mobile App và Database
+Tôi rất thích tìm hiểu học hỏi về lập trình, phần mềm.
 
 
 # 💻 Tech Stack:
